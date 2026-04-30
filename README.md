@@ -39,7 +39,6 @@ Algorithm    C++
 Data Logic   Graph (Adjacency Matrix)
 
 ---
-
 📂 Project Structure
 
 frontend/
